@@ -1,4 +1,4 @@
-# Bonjour, je me présent, je m'appel Logan
+# Bonjour, je me présente, je m'appel Logan
 
 Bienvenue sur mon Git 
 Je suis **Développeur Full Stack Junior** passionné par la gestion de projets, mais aussi de la création de ces derniers
